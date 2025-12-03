@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Model files (large binary files - exclude from repo)
+models/*.pkl
+
+# Environment variables
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (large files - exclude from repo)
+data/*.csv
+data/*.xlsx
+data/*.zip
+data/processed/*.csv
+sales_prediction.db
+
+# Documentation/Setup guides (not needed in repo)
+SETUP_GUIDE.md
+HOW_TO_RUN.md
+DATABASE_OPTIONS.md
+WHICH_APP_TO_USE.md
+FIXES_APPLIED.md
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
